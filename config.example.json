@@ -1,0 +1,31 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8787,
+    "debug": false
+  },
+  "auth": {
+    "codex_home": "~/.codex",
+    "auth_file": null
+  },
+  "codex": {
+    "base_url": "https://chatgpt.com/backend-api/codex",
+    "timeout_seconds": 600,
+    "connect_timeout_seconds": 20,
+    "model": "gpt-5",
+    "reasoning_effort": "auto",
+    "reasoning_summary": "detailed",
+    "include_reasoning": true,
+    "originator": "claudex"
+  },
+  "claude": {
+    "dummy_api_key": "codex-proxy",
+    "model_map": {
+      "claude-opus-4-6": "gpt-5",
+      "claude-opus-4-5": "gpt-5",
+      "claude-sonnet-4-6": "gpt-5",
+      "claude-sonnet-4-5": "gpt-5",
+      "claude-haiku-4-5-20251001": "gpt-5-mini"
+    }
+  }
+}
